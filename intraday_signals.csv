@@ -1,0 +1,9 @@
+timestamp,us_time,nifty,price_change,ce_change,pe_change,pcr,signal,reason
+2026-05-09 09:28:46,09:28:46,24346.98,0.0,0,0,1.0,WAIT,No clear signal
+2026-05-09 09:29:48,09:29:48,24228.93,-0.48,0,0,1.0,WAIT,No clear signal
+2026-05-09 09:30:48,09:30:48,24343.36,0.47,0,0,1.0,WAIT,No clear signal
+2026-05-09 09:31:48,09:31:48,24360.23,0.07,0,0,1.0,WAIT,No clear signal
+2026-05-09 09:32:49,09:32:49,24241.8,-0.49,0,0,1.0,WAIT,No clear signal
+2026-05-09 09:33:49,09:33:49,24252.24,0.04,0,0,1.0,WAIT,No clear signal
+2026-05-09 09:34:49,09:34:49,24358.17,0.44,0,0,1.0,WAIT,No clear signal
+2026-05-09 09:35:49,09:35:49,24360.93,0.01,0,0,1.0,WAIT,No clear signal
